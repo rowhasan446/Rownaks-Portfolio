@@ -1,0 +1,9 @@
+node_modules
+.next
+.env*
+!.env.example
+.data
+.data-test
+/design
+.vercel
+*.log
